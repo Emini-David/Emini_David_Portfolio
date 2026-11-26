@@ -539,6 +539,7 @@ textarea {
   width: 0;
   overflow: hidden;
   white-space: nowrap;
+  line-height: 1.15;
   border-right: 0.07em solid var(--color-accent);
   animation: hero-type-first 8s steps(10, end) infinite;
 }

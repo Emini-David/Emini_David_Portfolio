@@ -1,8 +1,14 @@
 {
-  "name": "rasheed-portfolio",
+  "name": "ogunfadewo-david-ayodele-portfolio",
   "version": "1.0.0",
   "private": true,
-  "description": "Rasheed Ayomide developer portfolio: React (client) + Express/MongoDB (server)",
+  "description": "Ogunfadewo David Ayodele developer portfolio: React (client) + Express/MongoDB (server)",
+  "author": "Ogunfadewo David Ayodele",
+  "homepage": "https://github.com/Emini-David/Emini_David_Portfolio",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Emini-David/Emini_David_Portfolio.git"
+  },
   "scripts": {
     "install:all": "npm install && npm install --prefix client && npm install --prefix server",
     "dev": "concurrently -n server,client -c yellow,cyan \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
